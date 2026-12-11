@@ -1,0 +1,10 @@
+streamlit
+tensorflow
+torch
+transformers>=5
+scikit-learn==1.6.1
+pandas
+numpy
+nltk
+emoji
+contractions
